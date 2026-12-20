@@ -8,7 +8,7 @@
         "${mod_author}"
     ],
     "contact": {
-        "homepage": "https://modrinth.com/mod/sunshine-grace",
+        "homepage": "https://teampreserved.com/sunshine-grace",
         "sources": "https://github.com/Sir-Cow/sunshine-grace",
         "issues": "https://github.com/Sir-Cow/sunshine-grace/issues"
     },
@@ -33,7 +33,8 @@
     "custom": {
         "modmenu": {
             "links": {
-                "modmenu.modrinth": "https://modrinth.com/mod/sunshine-grace",
+                "modmenu.website": "https://teampreserved.com/sunshine-grace",
+                "modmenu.modrinth": "https://modrinth.com/project/PjYGDgNf",
                 "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/sunshine-grace"
             },
             "update_checker": true

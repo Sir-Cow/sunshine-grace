@@ -44,13 +44,19 @@ val serverRunDirectory = file("run/$targetMinecraftVersion")
 
 val requiredJavaVersion: Int = when {
     targetMinecraftVersion.startsWith("26.") -> 25
-    targetMinecraftVersion.startsWith("1.20.") ||
+    targetMinecraftVersion.startsWith("1.20.5") ||
+            targetMinecraftVersion.startsWith("1.20.6") ||
             targetMinecraftVersion.startsWith("1.21.") -> 21
-    targetMinecraftVersion.startsWith("1.17.") ||
             targetMinecraftVersion.startsWith("1.18.") ||
-            targetMinecraftVersion.startsWith("1.19.") -> 17
-    targetMinecraftVersion == "1.16.5" -> 16
-    targetMinecraftVersion.startsWith("1.12.") ||
+            targetMinecraftVersion == "1.18" ||
+            targetMinecraftVersion.startsWith("1.19.") ||
+            targetMinecraftVersion == "1.19" ||
+            targetMinecraftVersion.startsWith("1.20.") ||
+            targetMinecraftVersion == "1.20" -> 17
+            targetMinecraftVersion.startsWith("1.17.") ||
+            targetMinecraftVersion == "1.17" -> 17
+            targetMinecraftVersion == "1.16.5" -> 16
+            targetMinecraftVersion.startsWith("1.12.") ||
             targetMinecraftVersion.startsWith("1.13.") ||
             targetMinecraftVersion.startsWith("1.14.") ||
             targetMinecraftVersion.startsWith("1.15.") ||
